@@ -1,0 +1,130 @@
+.card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--surface);
+  transition: transform var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--line-active);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .45), 0 0 0 1px rgba(46, 124, 246, .25);
+}
+
+.card:hover .imgBox img {
+  transform: scale(1.06);
+}
+
+.imgBox {
+  display: block;
+  position: relative;
+  background: var(--surface);
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.imgBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--dur-mid) var(--ease);
+}
+
+.off {
+  position: absolute;
+  top: var(--space-3);
+  inset-inline-start: var(--space-3);
+  background: var(--accent-2);
+  color: #fff;
+  font-size: var(--text-label);
+  padding: 2px var(--space-3);
+  border-radius: var(--radius-pill);
+}
+
+.body {
+  padding: var(--space-4);
+}
+
+.name {
+  font-family: var(--font-display);
+  font-weight: 500;
+  display: block;
+}
+
+.model {
+  font-family: var(--font-mono);
+  color: var(--silver);
+  font-size: var(--text-label);
+}
+
+.spec {
+  color: var(--mute);
+  font-size: var(--text-label);
+  margin: var(--space-1) 0 var(--space-2);
+}
+
+.tag {
+  display: inline-block;
+  border: 1px solid var(--line);
+  color: var(--silver);
+  font-size: var(--text-label);
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-pill);
+  margin-bottom: var(--space-2);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.price {
+  margin: 0;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.price s {
+  color: var(--mute);
+  margin-inline-start: var(--space-2);
+  font-size: var(--text-label);
+}
+
+.add {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  width: 100%;
+  min-height: 48px;
+  margin-top: var(--space-4);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  transition: background var(--dur-fast) var(--ease);
+}
+
+.add:hover {
+  background: #1f6ae0;
+}
+
+.out {
+  display: block;
+  text-align: center;
+  margin-top: var(--space-4);
+  min-height: 48px;
+  line-height: 48px;
+}
+
+.out {
+  color: var(--mute);
+  font-size: var(--text-label);
+}

@@ -1,0 +1,131 @@
+.page {
+  display: flex;
+  justify-content: center;
+  padding-block: var(--section);
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: var(--space-7) var(--space-6);
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  color: var(--accent);
+  margin: 0 0 var(--space-3);
+  letter-spacing: 2px;
+}
+
+.card h1 {
+  font-size: var(--text-h1);
+}
+
+.text {
+  color: var(--silver);
+  margin-block: var(--space-3) var(--space-6);
+}
+
+.field {
+  margin-bottom: var(--space-5);
+}
+
+.field label {
+  display: block;
+  font-size: var(--text-label);
+  color: var(--silver);
+  margin-bottom: var(--space-2);
+}
+
+.field input {
+  width: 100%;
+  min-height: 52px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  padding-inline: var(--space-4);
+  font-family: var(--font-text);
+  text-align: left;
+}
+
+.field input:focus {
+  border-color: var(--line-active);
+  outline: none;
+}
+
+.field input::placeholder {
+  color: var(--mute);
+}
+
+.pass {
+  position: relative;
+}
+
+.pass input {
+  padding-left: var(--space-7);
+}
+
+.pass button {
+  position: absolute;
+  left: var(--space-2);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  background: none;
+  border: none;
+  color: var(--mute);
+  cursor: pointer;
+}
+
+.error {
+  color: var(--danger);
+  font-size: var(--text-label);
+  margin: var(--space-2) 0 0;
+}
+
+.alert {
+  color: var(--danger);
+  border: 1px solid var(--danger);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.btn {
+  width: 100%;
+  min-height: 52px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: var(--text-body);
+  cursor: pointer;
+  transition: opacity var(--dur-fast) var(--ease);
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.switch {
+  color: var(--silver);
+  text-align: center;
+  margin: var(--space-5) 0 0;
+}
+
+.switch a {
+  color: var(--accent);
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: var(--space-6) var(--space-5);
+  }
+}

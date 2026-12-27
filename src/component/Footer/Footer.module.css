@@ -1,0 +1,94 @@
+.foot {
+  background: var(--bar);
+  border-top: 1px solid var(--line);
+  margin-top: var(--section);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 2fr;
+  gap: var(--space-6);
+  padding-block: var(--space-8);
+}
+
+.logo {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  letter-spacing: 4px;
+  margin: 0 0 var(--space-3);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.mark {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  letter-spacing: 0;
+  box-shadow: 0 0 18px rgba(46, 124, 246, .55);
+}
+
+.social {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+.grid .social a {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.grid .social a:hover {
+  border-color: var(--line-active);
+  color: var(--accent);
+}
+
+.text {
+  color: var(--mute);
+  margin: 0;
+}
+
+.grid h3 {
+  font-size: var(--text-body);
+  margin-bottom: var(--space-4);
+}
+
+.grid a {
+  display: block;
+  color: var(--silver);
+  padding-block: var(--space-1);
+}
+
+.grid a:hover {
+  color: var(--ink);
+}
+
+.bottom {
+  border-top: 1px solid var(--line);
+  padding-block: var(--space-4);
+  color: var(--mute);
+  font-size: var(--text-label);
+  font-family: var(--font-mono);
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

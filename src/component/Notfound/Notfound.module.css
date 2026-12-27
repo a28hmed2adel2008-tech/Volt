@@ -1,0 +1,32 @@
+.box {
+  text-align: center;
+  padding-block: var(--section);
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-size: var(--text-spec);
+  color: var(--accent);
+  margin: 0;
+  line-height: 1;
+}
+
+.box h1 {
+  font-size: var(--text-h1);
+  margin-block: var(--space-4);
+}
+
+.text {
+  color: var(--silver);
+}
+
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  border-radius: var(--radius-pill);
+  padding: var(--space-3) var(--space-7);
+  margin-top: var(--space-5);
+  min-height: 52px;
+  line-height: 28px;
+}
